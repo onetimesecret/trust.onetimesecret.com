@@ -1,0 +1,39 @@
+REMAINING_DECISIONS.md
+  s_6f4d6f767ad9da::t_94215a4cb4e213 47-49,234-239,247
+WHATS-CHANGED.md
+  s_6f4d6f767ad9da::t_94215a4cb4e213 82-87
+src/pages/privacy.mdx
+  s_6f4d6f767ad9da::t_94215a4cb4e213 97,111,118,141,185
+src/pages/toms.mdx
+  s_6f4d6f767ad9da::t_94215a4cb4e213 64
+src/pages/terms.mdx
+  s_6f4d6f767ad9da::t_94215a4cb4e213 284
+src/pages/dpa.mdx
+  s_6f4d6f767ad9da::t_94215a4cb4e213 136,216
+CHANGELOG.md
+  s_6f4d6f767ad9da::t_94215a4cb4e213 224-228,230-231,240-241
+src/components/RegionArchitecture.astro
+  s_6f4d6f767ad9da::t_94215a4cb4e213 6-7,29,31-32,112,117-118
+docs/decisions/ADR-002-transfer-mechanisms.md
+  s_6f4d6f767ad9da::t_94215a4cb4e213 33
+src/content/trust.yaml
+  s_6f4d6f767ad9da::t_94215a4cb4e213 14,270,275,277-294,339,349-350,431-434,461
+src/lib/trust-config.ts
+  s_6f4d6f767ad9da::t_94215a4cb4e213 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6ccac227aebf857baffab4055e4b0ab13a59e25d",
+  "prompts": {},
+  "sessions": {
+    "s_6f4d6f767ad9da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22e35-1aed-7230-86cc-c965e84de0ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
