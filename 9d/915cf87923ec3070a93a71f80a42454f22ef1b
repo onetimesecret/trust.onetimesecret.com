@@ -1,0 +1,37 @@
+src/layouts/PolicyLayout.astro
+  s_6f4d6f767ad9da::t_10c0eeee2f9285 45-47,52,99-101
+  s_6f4d6f767ad9da::t_d68a03c79a0036 11,24-25,36,39-44,48,51,87-98,104
+src/content/document-manifest.yaml
+  s_6f4d6f767ad9da::t_d68a03c79a0036 5-8
+src/lib/manifest.ts
+  s_6f4d6f767ad9da::t_d68a03c79a0036 29,40-47
+  s_6f4d6f767ad9da::t_6e81fb4350a4dd 48
+src/content/trust.yaml
+  s_6f4d6f767ad9da::t_10c0eeee2f9285 453,459
+src/pages/documents.astro
+  s_6f4d6f767ad9da::t_d68a03c79a0036 17,24-25
+src/pages/index.astro
+  s_6f4d6f767ad9da::t_d68a03c79a0036 30,50-55
+src/pages/subprocessors.astro
+  s_6f4d6f767ad9da::t_d68a03c79a0036 47-48,66-68,87-88,152
+src/pages/your-audit.astro
+  s_6f4d6f767ad9da::t_d68a03c79a0036 56-57
+src/lib/sitemap.ts
+  s_6f4d6f767ad9da::t_d68a03c79a0036 93-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d915cf87923ec3070a93a71f80a42454f22ef1b",
+  "prompts": {},
+  "sessions": {
+    "s_6f4d6f767ad9da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22e35-1aed-7230-86cc-c965e84de0ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
