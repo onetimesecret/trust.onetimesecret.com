@@ -1,0 +1,19 @@
+src/content/trust.yaml
+  s_6f4d6f767ad9da::t_7931b3c2348fe2 89,339,350-354
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d7230d2dc774c8066bcd810f2eff511a67fb469",
+  "prompts": {},
+  "sessions": {
+    "s_6f4d6f767ad9da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22e35-1aed-7230-86cc-c965e84de0ed",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
