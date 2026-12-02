@@ -1,0 +1,16 @@
+src/layouts/PolicyLayout.astro
+  h_c08d886a405493 59
+src/layouts/TrustLayout.astro
+  h_c08d886a405493 53-76,109,243-263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a78f3bd1507b8d89c68a7e3ced15163bc0be7b3a",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
