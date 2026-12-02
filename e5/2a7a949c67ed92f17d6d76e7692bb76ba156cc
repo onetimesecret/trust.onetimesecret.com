@@ -1,0 +1,20 @@
+astro.config.mjs
+  s_6f4d6f767ad9da::t_a2eac87e55cc54 73-75,127-129
+  s_6f4d6f767ad9da::t_04c7917e6698af 130-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e52a7a949c67ed92f17d6d76e7692bb76ba156cc",
+  "prompts": {},
+  "sessions": {
+    "s_6f4d6f767ad9da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22e35-1aed-7230-86cc-c965e84de0ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
