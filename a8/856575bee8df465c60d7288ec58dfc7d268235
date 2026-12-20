@@ -1,0 +1,37 @@
+src/content/trust.yaml
+  s_1b818284da12f5::t_748ff978947770 245,274
+  s_1b818284da12f5::t_367ea854e7f6d6 153,300
+  s_1b818284da12f5::t_4c0538b49e00e0 85,243-244,254,273
+src/components/RegionArchitecture.astro
+  s_1b818284da12f5::t_748ff978947770 5-6,11-12,28,31,70-71,81-83,96,103,110,122,141,153,157,160-162,165,169,173,175-176,182,186,194-205,209,211-217,232-238,242-256,271-280,287,289-312,324,336-341
+  s_1b818284da12f5::t_f1ccdd13780ae5 20-22,104,123,174,257-270
+  s_1b818284da12f5::t_367ea854e7f6d6 163-164,392
+src/lib/trust-config.ts
+  s_1b818284da12f5::t_748ff978947770 55
+  s_1b818284da12f5::t_4c0538b49e00e0 52-54
+src/pages/index.astro
+  s_1b818284da12f5::t_367ea854e7f6d6 29
+  s_1b818284da12f5::t_4c0538b49e00e0 30
+src/pages/subprocessors.astro
+  s_1b818284da12f5::t_f1ccdd13780ae5 40-41
+  s_1b818284da12f5::t_4c0538b49e00e0 2,28,35-39,42-44
+  s_1b818284da12f5::t_440f3cdec5bd05 45
+src/components/RegisterEntry.astro
+  s_1b818284da12f5::t_4c0538b49e00e0 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a8856575bee8df465c60d7288ec58dfc7d268235",
+  "prompts": {},
+  "sessions": {
+    "s_1b818284da12f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2809c-a50f-7061-9bff-79f68159a9cc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
