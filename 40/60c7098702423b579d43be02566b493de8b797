@@ -1,0 +1,25 @@
+src/content/trust.yaml
+  s_1b818284da12f5::t_4cc62d3f9d19a2 50-53,58-61,65,127,137,139,183,204,214-215,217,220-224,226,243-257,260,296-307,441-445
+src/lib/trust-config.ts
+  s_1b818284da12f5::t_97c1c1f0167f59 97
+src/components/RegisterEntry.astro
+  s_1b818284da12f5::t_6f8fcb44723dbe 35,69,72
+src/components/RegionArchitecture.astro
+  s_1b818284da12f5::t_ad645fdecf8190 2,104,119,123,155,161,194-198,377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4060c7098702423b579d43be02566b493de8b797",
+  "prompts": {},
+  "sessions": {
+    "s_1b818284da12f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2809c-a50f-7061-9bff-79f68159a9cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
