@@ -1,0 +1,19 @@
+src/components/RegionArchitecture.astro
+  s_1b818284da12f5::t_53f655f43af456 196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c15c555b375739e3a3863b60d98379e66efbbe1",
+  "prompts": {},
+  "sessions": {
+    "s_1b818284da12f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2809c-a50f-7061-9bff-79f68159a9cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
