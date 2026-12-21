@@ -1,0 +1,43 @@
+src/components/RegionArchitecture.astro
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 3,156,158,160
+  s_a5db4c095ec04f::t_9fbf9cf220c032 117
+src/content/trust.yaml
+  s_a5db4c095ec04f::t_4c018c9f6171a5 5-6,15,21-22,24-26,59,127,134,137,180,215,220,237-238,242,249,251,273-276,299,302-307,345-346,351-352,472
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 23
+src/pages/privacy.mdx
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 9,116,168-170,174
+REMAINING_DECISIONS.md
+  s_a5db4c095ec04f::t_9fbf9cf220c032 62-78
+src/pages/terms.mdx
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 8,125
+src/lib/trust.ts
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 14-15
+docs/how-this-site-works.md
+  s_a5db4c095ec04f::t_9fbf9cf220c032 84-89
+scripts/trust-register.test.mjs
+  s_a5db4c095ec04f::t_823ca492bd9028 1-31
+src/pages/subprocessors.astro
+  s_a5db4c095ec04f::t_9fbf9cf220c032 41
+src/lib/trust-config.ts
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 41,136-137,292-296,303-305
+src/components/ScheduleA.astro
+  s_a5db4c095ec04f::t_9fbf9cf220c032 36-37
+src/components/RegisterEntry.astro
+  s_a5db4c095ec04f::t_4e5ffef8a28a0e 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9bdc6d258c590e4a20f5f0cfac6a1ae3c5d5a5c0",
+  "prompts": {},
+  "sessions": {
+    "s_a5db4c095ec04f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296e0-b1b1-7b80-a4d6-4a479baf36e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
