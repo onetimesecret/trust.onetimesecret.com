@@ -1,0 +1,37 @@
+scripts/check-site.mjs
+  s_a5db4c095ec04f::t_b4138c6ab2eb50 4,8-9,40-44,56,61-63,68-69
+.gitlab-ci.yml
+  s_a5db4c095ec04f::t_64fb5cb13f8d44 1-2,7-8,13,32,39,42,45-54,57-69,72,87-93,101-107
+astro.config.mjs
+  s_a5db4c095ec04f::t_b4138c6ab2eb50 6-7,164-167,173,180-181
+  s_a5db4c095ec04f::t_8280eecf819495 88-89,174,182-183
+  s_51a30d888ae021::t_490c714753f236 184
+scripts/publish-site.mjs
+  s_a5db4c095ec04f::t_b4138c6ab2eb50 7-8,13-15
+src/pages/subprocessors.astro
+  s_a5db4c095ec04f::t_b4138c6ab2eb50 5,88-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "70b2d0192f03abeedc489f8d3aa41f1517fe8c5f",
+  "prompts": {},
+  "sessions": {
+    "s_51a30d888ae021": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c89-8be0-7741-9b32-20a213a8d0ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a5db4c095ec04f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296e0-b1b1-7b80-a4d6-4a479baf36e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
