@@ -1,0 +1,25 @@
+README.md
+  s_b5ec9f21a0893f::t_7dfdddf24d73e7 57-96
+scripts/publish-site.mjs
+  s_b5ec9f21a0893f::t_c8d195c57403d2 1-23
+scripts/check-site.mjs
+  s_b5ec9f21a0893f::t_c8d195c57403d2 1-74
+.gitlab-ci.yml
+  s_b5ec9f21a0893f::t_6b34b569a8642d 1-2,12,16,36-40,42-43,46-49,51-53,55,59,61-62,64-66,68,70-76,78-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e83fd7dbb677193050912947031be7ce01544ea0",
+  "prompts": {},
+  "sessions": {
+    "s_b5ec9f21a0893f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296ac-71ab-76a0-b883-b65e7b46ab7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
