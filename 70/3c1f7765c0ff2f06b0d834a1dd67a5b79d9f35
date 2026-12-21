@@ -1,0 +1,51 @@
+src/pages/404.astro
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 6
+src/content/trust.yaml
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 25
+src/lib/trust.ts
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 23
+src/lib/sitemap.ts
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 31,90-92
+scripts/trust-register.test.mjs
+  s_b5ec9f21a0893f::t_aa2faee3cb4b54 10-13
+docs/how-this-site-works.md
+  s_b5ec9f21a0893f::t_1872c337e88376 23,76-79
+  s_0761919dae43bb::t_502b04311e49a8 80
+README.md
+  s_b5ec9f21a0893f::t_1872c337e88376 61-67,96
+src/pages/documents.astro
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 3-4,9,15-16,22,27-29
+REMAINING_DECISIONS.md
+  s_b5ec9f21a0893f::t_1872c337e88376 68,78-86
+  s_0761919dae43bb::t_9238b2ad1e9a82 87
+src/layouts/TrustLayout.astro
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 64
+scripts/check-site.mjs
+  s_b5ec9f21a0893f::t_aa2faee3cb4b54 7,9,29,31-32,34-35,38-39,44,56,62
+src/pages/index.astro
+  s_b5ec9f21a0893f::t_d1dd64d444a2e8 13,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "703c1f7765c0ff2f06b0d834a1dd67a5b79d9f35",
+  "prompts": {},
+  "sessions": {
+    "s_0761919dae43bb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296aa-f327-7152-bfe9-feac18667fb4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b5ec9f21a0893f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296ac-71ab-76a0-b883-b65e7b46ab7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
