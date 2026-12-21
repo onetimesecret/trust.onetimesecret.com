@@ -1,0 +1,40 @@
+src/lib/sitemap.ts
+  s_1b818284da12f5::t_4e2c082ceb9f70 46-49,98-99
+src/pages/terms.mdx
+  s_1b818284da12f5::t_23e462bebd3a51 120
+  s_1b818284da12f5::t_ce28432a4f6511 42,68,88,117,121,124-125,173,195,281,344,356,425,433,506,518,532,540
+  s_1b818284da12f5::t_bc3cd4050b475a 122
+src/components/RegionArchitecture.astro
+  s_1b818284da12f5::t_d4bdab22fe6772 4
+src/pages/documents.astro
+  s_1b818284da12f5::t_4e2c082ceb9f70 3,5-11,22-23,29-34
+src/pages/privacy.mdx
+  s_1b818284da12f5::t_1a896813169ecf 171,186,233
+  s_1b818284da12f5::t_ce28432a4f6511 8,18,32,36,38,58,64,66,70,76,82,88,108,110-113,115,117,123,151,155,163,165,167,169,173,175-176,215,225,251,255,259,263
+src/lib/regional-services.ts
+  s_1b818284da12f5::t_d4bdab22fe6772 1-40
+src/components/PolicyRegions.astro
+  s_1b818284da12f5::t_1b27d41dceffad 3-8,15,19,21-22,24-26,29-30,39-55
+  s_1b818284da12f5::t_d4bdab22fe6772 1-2,9-14,16-18,20,23,27-28,31-38
+src/layouts/TrustLayout.astro
+  s_1b818284da12f5::t_4e2c082ceb9f70 66
+src/layouts/PolicyLayout.astro
+  s_1b818284da12f5::t_4e2c082ceb9f70 35,51,53,57,61,106,149
+  s_1b818284da12f5::t_1a896813169ecf 124-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a70759fdbcfb0df1771081734effef4eba846be",
+  "prompts": {},
+  "sessions": {
+    "s_1b818284da12f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2809c-a50f-7061-9bff-79f68159a9cc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
