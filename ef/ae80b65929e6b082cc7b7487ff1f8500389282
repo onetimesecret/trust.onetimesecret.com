@@ -1,0 +1,40 @@
+docs/how-to-trust-but-verify-the-content.md
+  s_a5db4c095ec04f::t_c9304d64fe952e 8,12-16,28-35
+docs/decisions/README.md
+  s_a5db4c095ec04f::t_452e2faff8a1cc 12,15
+README.md
+  s_a5db4c095ec04f::t_452e2faff8a1cc 17,57-80,83-86,88-89,96,99-101,104-107
+docs/decisions/ADR-006-public-register.md
+  s_a5db4c095ec04f::t_8280eecf819495 3-5
+  s_a5db4c095ec04f::t_452e2faff8a1cc 13-35
+docs/how-this-site-works.md
+  s_a5db4c095ec04f::t_c9304d64fe952e 21,69-72,115,124-128
+REMAINING_DECISIONS.md
+  s_a5db4c095ec04f::t_c9304d64fe952e 132-134,138-139,143-145,148
+  s_a5db4c095ec04f::t_8280eecf819495 140-141,146
+  s_51a30d888ae021::t_c5f478df58f115 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efae80b65929e6b082cc7b7487ff1f8500389282",
+  "prompts": {},
+  "sessions": {
+    "s_51a30d888ae021": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c89-8be0-7741-9b32-20a213a8d0ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a5db4c095ec04f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296e0-b1b1-7b80-a4d6-4a479baf36e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
