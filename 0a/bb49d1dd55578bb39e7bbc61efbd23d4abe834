@@ -1,0 +1,29 @@
+package.json
+  s_a5db4c095ec04f::t_8ee68348416ef1 9-10
+scripts/check-trust-placeholders.mjs
+  s_a5db4c095ec04f::t_8ee68348416ef1 5-6,21-23,25-33
+scripts/check-trust-release.mjs
+  s_a5db4c095ec04f::t_8280eecf819495 7-8,14
+  s_a5db4c095ec04f::t_8ee68348416ef1 1-6,9-13,15-43
+src/content/trust.approved.sha256
+  s_a5db4c095ec04f::t_8ee68348416ef1 1
+scripts/check-trust-release.test.mjs
+  s_a5db4c095ec04f::t_93b819abc46c11 1-11,18-27,29-41
+  s_a5db4c095ec04f::t_8280eecf819495 12-17,28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0abb49d1dd55578bb39e7bbc61efbd23d4abe834",
+  "prompts": {},
+  "sessions": {
+    "s_a5db4c095ec04f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296e0-b1b1-7b80-a4d6-4a479baf36e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
