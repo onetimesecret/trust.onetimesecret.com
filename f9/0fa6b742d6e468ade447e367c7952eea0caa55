@@ -1,0 +1,19 @@
+src/content/trust.yaml
+  s_abd33a31b4aed3::t_080220a623d37a 331-337,340-341,343,353-427,446-453,474-544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f90fa6b742d6e468ade447e367c7952eea0caa55",
+  "prompts": {},
+  "sessions": {
+    "s_abd33a31b4aed3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d62-3882-7412-8f4b-14845cd67d0e",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
