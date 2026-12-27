@@ -1,0 +1,16 @@
+docs/research/2026/20261030-trust-center-research/00-INDEX.md
+  h_c08d886a405493 51,58,60,66-71
+docs/research/2026/20261226-trust-center-verification-and-gaps.md
+  h_c08d886a405493 1-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "569928f3c27433555176f919dd3666beb8f3557e",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
