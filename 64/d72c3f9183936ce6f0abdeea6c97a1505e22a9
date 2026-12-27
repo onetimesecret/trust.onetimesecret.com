@@ -1,0 +1,19 @@
+docs/research/2026/20261030-trust-center-research/00-INDEX.md
+  s_8b3142079d55e6::t_e73eb5ba93382c 13,42,44-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64d72c3f9183936ce6f0abdeea6c97a1505e22a9",
+  "prompts": {},
+  "sessions": {
+    "s_8b3142079d55e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5eb-8c9e-75f2-b0e2-5f122879c19e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
