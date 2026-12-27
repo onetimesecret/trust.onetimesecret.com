@@ -48,20 +48,24 @@ Append new verification passes and gap/confidence reports chronologically below 
 | ID | Date | Scope and method | Result | Record |
 |---|---|---|---|---|
 | `V1` | `2026-07-20` | Independent direct HTTP re-fetch of 4 cited sources: Secureframe Website Terms, Lev "A note on this documentation", Stripe `service-providers` page, and AFFiNE Editorial Policy | 4/4 confirmed verbatim | [05-clause-patterns.md](./05-clause-patterns.md#verification-status) |
+| `V2` | `2026-12-26` | Repeated `V1` direct HTTP re-fetch (4 baseline sources), rendered 9 JS-shell trust portals via headless Chromium (`G1.1`), and fetched/parsed primary HTML, `.docx`, and `.pdf` legal sources across `G1.2`–`G1.4` | `V1` repeat: 3/4 verbatim unchanged, 1/4 materially revised (AFFiNE retracted its 7-day correction SLA and fixed review schedule on `2026-10-20`); `G1.1`–`G1.4` closed against primary sources | [20261226-trust-center-verification-and-gaps.md](../20261226-trust-center-verification-and-gaps.md) |
 
 ### Confidence and gap reports
 
 | ID | Date | Scope | Summary | Location |
 |---|---|---|---|---|
 | `G1` | `2026-07-20` | Initial compilation baseline across files `01`–`05` | Flags snippet-only citations, JS-shell fetch failures, dated/secondary legal sources, and unlocated targets | Per-file `Not found / gaps` sections in [01](./01-tooling-landscape.md), [02](./02-trust-center-terms.md), [03](./03-subprocessor-practices.md), [04](./04-goodfaith-transparency-corrections.md); synthesis in [05](./05-clause-patterns.md#verification-status) |
+| `G2` | `2026-12-26` | Post-`V2` gap closure and drift assessment across `G1.1`–`G1.4` | Closes all crawlable `G1` gaps (Anthropic 15d DPA, Microsoft May/Nov 2026 `.docx` DPA, Fathom Video vs. Fathom Analytics 14d DPA, AWS/Harness/L2L/Lilt/Deltek/OneTrust primary texts, fremforge SLA & public correction log, Tuta in-app DPA gate); logs authenticated-only boundaries and post-July source drift | [20261226-trust-center-verification-and-gaps.md](../20261226-trust-center-verification-and-gaps.md#6-g2-post-verification-confidence-assessment-and-residual-boundaries) |
 
-### Tracked gaps
+#### Tracked gaps
 
 Update `Status` to reference the resolving pass or report ID (for example, `Resolved (V2)` or `Superseded (G2)`) as follow-up work lands.
 
 | Gap ID | Report | Category | Affected items | Constraint / handling | Status |
 |---|---|---|---|---|---|
-| `G1.1` | `G1` | Client-rendered JavaScript shells | Vanta-hosted and select Conveyor/Wolfia portals (Anthropic, Snowflake, Notion's hosted portal, Deltek, Scytale, Oneleet) | Plain HTTP fetch returned empty bodies; requires headless-browser rendering to capture body text | Open |
-| `G1.2` | `G1` | Secondary or dated legal texts | Anthropic subprocessor terms (Sept 2023 DPA PDF); Microsoft 6-month/30-day split (quoted via PPC Land); Fathom Analytics vs. `trust.fathom.video` domain attribution | Re-fetch primary contract/domain before citing in policy or legal text | Open |
-| `G1.3` | `G1` | Search-snippet-only quotes | Harness, L2L, Lilt, Deltek NDA, AWS GDPR DPA objection detail, OneTrust visitor terms | Captured from search snippets without full-page fetch; verify verbatim text before relying on wording | Open |
-| `G1.4` | `G1` | Niche or unlocated sources | Treviya and fremforge post-mortem windows; comparison-page correction clauses; Tuta subprocessor notice text (not found) | Treat smaller sites as pattern evidence rather than authority; check Tuta enterprise pages directly | Open |
+| `G1.1` | `G1` | Client-rendered JavaScript shells | Vanta-hosted and select Conveyor/Wolfia portals (Anthropic, Snowflake, Notion's hosted portal, Deltek, Scytale, Oneleet) | Plain HTTP fetch returned empty bodies; requires headless-browser rendering to capture body text | Resolved (`V2`) |
+| `G1.2` | `G1` | Secondary or dated legal texts | Anthropic subprocessor terms (Sept 2023 DPA PDF); Microsoft 6-month/30-day split (quoted via PPC Land); Fathom Analytics vs. `trust.fathom.video` domain attribution | Re-fetch primary contract/domain before citing in policy or legal text | Resolved (`V2`) |
+| `G1.3` | `G1` | Search-snippet-only quotes | Harness, L2L, Lilt, Deltek NDA, AWS GDPR DPA objection detail, OneTrust visitor terms | Captured from search snippets without full-page fetch; verify verbatim text before relying on wording | Resolved (`V2`) |
+| `G1.4` | `G1` | Niche or unlocated sources | Treviya and fremforge post-mortem windows; comparison-page correction clauses; Tuta subprocessor notice text (not found) | Treat smaller sites as pattern evidence rather than authority; check Tuta enterprise pages directly | Resolved (`V2`) |
+| `G2.1` | `G2` | Authenticated clickwrap and in-app contracts | Post-login NDA modals (SafeBase/Drata, Vanta, Conveyor, Wolfia, OneTrust `trustcenter-privacy.my.onetrust.com`) and Tuta's in-app Order Processing Agreement (`Settings -> Subscription`) | Non-public without active customer/requester credentials; rely on verified public visitor ToUs, public DPAs, and Deltek's public NDA FAQ | Accepted boundary (`G2`) |
+| `G2.2` | `G2` | Post-baseline source drift vs. immutable `01`–`05` files | AFFiNE `2026-10-20` withdrawal of 7-day correction SLA; Anthropic `2025-02-24` DPA 15-day window; Fathom Video vs. Fathom Analytics `14-day` DPA split; fremforge `docs.frem.sh` runbook `404` vs. live SLA §9 & correction log; `operatorsweekly.com` `HTTP 525` | Files `01`–`05` remain unmodified `2026-07-20` snapshots; cross-check citations against the `2026-12-26` `V2`/`G2` report | Documented (`V2`) |
