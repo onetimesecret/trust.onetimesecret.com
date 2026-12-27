@@ -1,0 +1,24 @@
+scripts/check-site.mjs
+  s_b5ec9f21a0893f::t_cfc482a98dcc2a 18-24
+  s_b5ec9f21a0893f::t_4b9db25e8af626 17,25-26,39
+scripts/check-site.test.mjs
+  s_b5ec9f21a0893f::t_4b9db25e8af626 1-24
+scripts/trust-register.test.mjs
+  s_b5ec9f21a0893f::t_cfc482a98dcc2a 10-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab80660307daa48f030a9cde9061c63a76143c73",
+  "prompts": {},
+  "sessions": {
+    "s_b5ec9f21a0893f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296ac-71ab-76a0-b883-b65e7b46ab7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
