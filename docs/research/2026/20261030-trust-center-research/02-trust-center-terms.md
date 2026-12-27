@@ -1,6 +1,8 @@
 # Production Trust Center Terms, Disclaimers & Self-Referential Clauses — Research Corpus
 
-Access date: 2026-07-20
+**Navigation:** [Index](./00-INDEX.md) · [01 Tooling](./01-tooling-landscape.md) · [03 Subprocessor Practices](./03-subprocessor-practices.md) · [04 Good-Faith & Corrections](./04-goodfaith-transparency-corrections.md) · [05 Synthesis](./05-clause-patterns.md)
+
+Access date: `2026-07-20`. Verbatim terms, disclaimers, accuracy caveats, and precedence clauses collected from ~30 live trust centers, platform Terms of Use, and small-SaaS legal pages.
 
 ## Pattern summary
 
@@ -188,7 +190,7 @@ Source: https://security.twilio.com/ — page `og:updated_time` 2026-05-17T14:33
 Incident-response disclosure entries on the same portal show Twilio's pattern for "no action needed"/accuracy-of-scope disclaimers issued directly through the trust center:
 > Twilio Sendgrid is aware of 3rd party claims made on BreachForums. However, there is no evidence to suggest that Twilio or Twilio SendGrid was breached. After reviewing a sampling of this data, we believe that none of this data originated from SendGrid.
 
-> **Your Datadog account is not at risk**. [sic — this line is quoted from Datadog's own portal, included above for comparison of house style]
+(Comparison note from Datadog's portal: Datadog also uses short "no action needed" headings in incident disclosures, e.g., **"Your Datadog account is not at risk"**.)
 
 Footer support/feedback line:
 > If you need help using this Trust Center, please contact us. [Contact support → help.twilio.com/submit]
@@ -214,7 +216,7 @@ Secure-communications / PGP disclosure section (an unusually concrete "here is e
 
 ---
 
-## Notion — notion.com/security (site) + trust.notion.com (Wolfia-powered portal, gap)
+## Notion — notion.com/security (site) + trustcenter.notion.com (Wolfia-powered portal, gap)
 
 Source: https://www.notion.com/security — no explicit page-level "last updated" date; footer copyright "© 2026 Notion Labs, Inc."
 
@@ -377,7 +379,7 @@ Vanta, source: https://help.vanta.com/en/articles/11345468-trust-center-ndas-cli
 
 Source: https://secureframe.com/websiteterms — **"These terms were last updated on 5/1/2023 and are effective immediately."** (explicit date stamp on page)
 
-This is the single most directly on-point clause found for the (a) "the trust center itself" and (c) "does not modify any agreement" categories, because Secureframe is itself a trust-center platform vendor disclaiming responsibility for the *content* of the trust centers it hosts for its own customers:
+This is the single most directly on-point clause found for trust-center-specific terms and "does not modify any agreement" disclaimers, because Secureframe is itself a trust-center platform vendor disclaiming responsibility for the *content* of the trust centers it hosts for its own customers:
 
 > Although we have attempted to provide accurate information on our Site, we assume no responsibility for the accuracy of the information. **Any Sites designated as "powered by Secureframe," such as our Trust Center pages, are operated and controlled solely by third parties and not Secureframe. Secureframe has no control over the information or content contained on such Sites, does not check the veracity or accuracy of such content, and disclaims all responsibility and liability therefore.**
 
@@ -409,11 +411,11 @@ Similar precedence clauses were found (via search snippets only — **not indepe
 
 ---
 
-## Lev — Trust Center (small/indie B2B SaaS — commercial real estate deal platform; found via generic search, not on the original target list, but the single best "precedence + accuracy caveat" clause found in this entire research pass)
+## Lev — Trust Center (small/indie B2B SaaS — commercial real estate deal platform; found via generic search, strongest precedence and accuracy caveat found)
 
 Source: https://www.lev.com/docs/learn/trust — **"Updated December 2025"** (explicit date stamp, appears twice on page)
 
-This is exactly the clause pattern the brief asked for, written in plain founder-voice language rather than legalese:
+This clause pairs a plain-language accuracy note with an explicit contract-precedence rule:
 
 > **A note on this documentation:** The information in this Trust Center reflects our current security practices and compliance status as of the date of last update. **While we strive to keep this documentation accurate and up-to-date, your agreements with Lev—including our Terms and Conditions and any executed contracts—are the definitive source of truth regarding our obligations and your rights.** If you have questions about specific commitments, contact trust@lev.com.
 

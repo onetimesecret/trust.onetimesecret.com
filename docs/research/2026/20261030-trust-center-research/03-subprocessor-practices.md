@@ -1,6 +1,8 @@
 # Subprocessor List Practices: Update Commitments, Notice Windows, Errors/Omissions
 
-Access date: 2026-07-20
+**Navigation:** [Index](./00-INDEX.md) · [01 Tooling](./01-tooling-landscape.md) · [02 Trust Center Terms](./02-trust-center-terms.md) · [04 Good-Faith & Corrections](./04-goodfaith-transparency-corrections.md) · [05 Synthesis](./05-clause-patterns.md)
+
+Access date: `2026-07-20`. Survey of subprocessor authorization, advance-notice windows, objection mechanisms, emergency carve-outs, and error/conflict handling across ~27 organizations.
 
 ## Pattern summary
 
@@ -43,7 +45,7 @@ Source: [gdpr-info.eu/art-28-gdpr](https://gdpr-info.eu/art-28-gdpr/) (official 
 
 > 2. The processor shall not engage another processor without prior specific or general written authorisation of the controller. In the case of general written authorisation, the processor shall inform the controller of any intended changes concerning the addition or replacement of other processors, thereby giving the controller the opportunity to object to such changes.
 
-Key point for the founder: **the statute names no number of days.** Every specific figure below (30 days, 15 days, 10 business days, etc.) is a contractual choice, not a legal minimum. A third-party monitoring service, Registora, states this explicitly:
+Key takeaway: **the statute names no number of days.** Every specific figure below (30 days, 15 days, 10 business days, etc.) is a contractual choice, not a legal minimum. A third-party monitoring service, Registora, states this explicitly:
 
 > "The 30-day subprocessor notice is a myth[.] A widespread belief holds that GDPR requires 30 days' notice before a subprocessor change. It does not. Article 28(2) requires prior notice and a genuine right to object, but it names no number of days - the timeframe is whatever your Data Processing Agreement sets."
 Source: [registora.com/guides/the-30-day-notification-myth](https://registora.com/guides/the-30-day-notification-myth)
@@ -329,12 +331,12 @@ Per-product subprocessor pages exist separately for each 37signals product (Base
 
 Source: [fathom.ai/dpa](https://www.fathom.ai/dpa) — "Last Updated: May 5, 2026"
 
-Built on the **Common Paper DPA Standard Terms v1.1** (an open, reusable legal template — worth flagging to a small-SaaS founder as a starting point rather than drafting from scratch):
+Built on the **Common Paper DPA Standard Terms v1.1** (an open, reusable legal template worth considering for small-SaaS DPAs rather than drafting from scratch):
 
 > 2.6. Subprocessors.
 > 1. Provider will not provide, transfer, or hand over any Customer Personal Data to a Subprocessor unless Customer has approved the Subprocessor. The current list of Approved Subprocessors includes the identities of the Subprocessors, their country of location, and their anticipated Processing tasks. Provider will inform Customer at least 10 business days in advance and in writing of any intended changes to the Approved Subprocessors whether by addition or replacement of a Subprocessor, which allows Customer to have enough time to object to the changes before the Provider begins using the new Subprocessor(s). Provider will give Customer the information necessary to allow Customer to exercise its right to object to the change to Approved Subprocessors. Customer has 30 days after notice of a change to the Approved Subprocessors to object, otherwise Customer will be deemed to accept the changes. If Customer objects to the change within 30 days of notice, Customer and Provider will cooperate in good faith to resolve Customer's objection or concern.
 
-Note the internal tension worth flagging to the founder: the *advance* notice before use is only 10 business days, but the *objection* window is 30 days — meaning Fathom may already be using the new subprocessor before the objection window closes, unless "at least 10 business days advance" is read generously. This is a template quirk, not necessarily intentional.
+Note the internal tension in that wording: the *advance* notice before use is only 10 business days, but the *objection* window is 30 days — meaning Fathom may already be using the new subprocessor before the objection window closes, unless "at least 10 business days advance" is read generously. This is a template quirk, not necessarily intentional.
 
 Attribution footer: "Common Paper DPA Standard Terms Version 1.1 are available at commonpaper.com/standards/data-processing-agreement/1.1 and are used under CC BY 4.0."
 
@@ -342,7 +344,7 @@ Attribution footer: "Common Paper DPA Standard Terms Version 1.1 are available a
 
 ## Fathom Analytics (privacy-first web analytics — separate company from Fathom Video above)
 
-Source (Trust Center): [trust.fathom.video](https://trust.fathom.video/)
+Source (Trust Center): [trust.fathom.video](https://trust.fathom.video/) *(Unverified domain mismatch: `trust.fathom.video` appears to belong to Fathom Video (`fathom.ai`), whereas Fathom Analytics is `usefathom.com`; not re-fetched in this pass.)*
 
 > We will use this section to notify customers of any changes to our subprocessors. By subscribing to Trust Center updates, you will automatically receive notifications whenever we add, remove, or modify subprocessors that process customer data.
 
@@ -374,7 +376,7 @@ Source: [activecampaign.com/legal/dpa](https://www.activecampaign.com/legal/dpa)
 
 > 4. **Sub-processors.** Company will not engage another processor to Process Personal Information on behalf of Client for the purpose of fulfilling Company's obligations with respect to the provision of the Services under the Agreement (a "Sub-processor") without authorization from Client. ... Client hereby provides its general written authorization for Company to engage Sub-processors. Company will notify Client of the appointment of any new Sub-processors by way of updating Company's Sub-processor webpage located at https://www.activecampaign.com/legal/subprocessors ... If within 7 days of Company posting such update, Client does not notify Company in writing of any objections (on reasonable grounds relating to the protection of Personal Information) to the appointment, it will be deemed that Client has consented to the appointment.
 
-The ActiveCampaign/Postmark **7-day** objection window is the shortest fixed number found in this research (tied only by the untimed-but-implicitly-fast Illumio/general-ToU pattern). Also notable: for ActiveCampaign, **posting the webpage update is itself the notice trigger** — the 7-day clock starts at "Company posting such update," not at email receipt, meaning customers who don't check the page or subscribe could miss the window without any individualized notice.
+The ActiveCampaign/Postmark **7-day** objection window is the shortest fixed-day window found in this research (Illumio's general website ToU specifies no fixed day count). Also notable: for ActiveCampaign, **posting the webpage update is itself the notice trigger** — the 7-day clock starts at "Company posting such update," not at email receipt, meaning customers who don't check the page or subscribe could miss the window without any individualized notice.
 
 ActiveCampaign's DPA also carries a blunt disclaimer, itself of interest to the "accuracy disclaimer" theme even though it's about the DPA generally rather than the subprocessor list specifically:
 > 11. **DISCLAIMER.** COMPANY MAKES NO REPRESENTATION OR WARRANTY THAT THIS ADDENDUM IS LEGALLY SUFFICIENT TO MEET CLIENT'S NEEDS UNDER APPLICABLE LAW... THE PARTIES AGREE THAT THERE WILL BE NO PRESUMPTION THAT ANY AMBIGUITIES IN THIS ADDENDUM WILL BE CONSTRUED OR INTERPRETED AGAINST THE DRAFTER.
@@ -410,7 +412,7 @@ Note the clause 5.2 phrasing ("intended changes concerning the addition or repla
 >
 > If you're working through your own GDPR compliance and something's missing or unclear, let us know — this latest round of updates came directly from a customer asking good questions.
 
-This is exactly the kind of transparent, low-drama "we found and fixed omissions in our subprocessor list" incident the research brief asked for — a real small SaaS admitting its list was incomplete (missing Stripe and its own analytics vendor), triggered by a customer's compliance review, fixed without any framing of fault or crisis.
+This is a clear example of a transparent, low-drama disclosure of omissions in a subprocessor list — a real small SaaS admitting its list was incomplete (missing Stripe and its own analytics vendor), triggered by a customer's compliance review, and fixed without crisis framing.
 
 ---
 
@@ -423,7 +425,7 @@ Source: [proton.me/legal/dpa](https://proton.me/legal/dpa) — "Last modified: F
 >
 > Processor ensures that Subprocessors are subject to an agreement with Processor no less restrictive and protective than the present Agreement with respect to the protection of Company Personal Data to the extent applicable to the nature of the services provided by the Subprocessor.
 
-Notable gap: **no fixed day count, no explicit objection right, no termination/refund consequence stated** — Proton's DPA defers entirely to an undefined "Privacy Policy notification process" for subprocessor changes. This is surprising for a privacy-focused company and worth flagging directly to the founder as a contrast case: reputation for privacy does not automatically mean tighter subprocessor-notice contract language.
+Notable gap: **no fixed day count, no explicit objection right, no termination/refund consequence stated** — Proton's DPA defers entirely to an undefined "Privacy Policy notification process" for subprocessor changes. This is a useful contrast case: reputation for privacy does not automatically mean tighter subprocessor-notice contract language.
 
 ---
 
@@ -435,7 +437,7 @@ Notable gap: **no fixed day count, no explicit objection right, no termination/r
 
 ## OpenProject
 
-**High-value "describe-and-evidence, official EU template" example**, as flagged in the task brief — OpenProject's DPA is not custom-drafted prose but the literal EU Commission-mandated Controller-to-Processor Standard Contractual Clauses (per Art. 28(7) GDPR, EU Decision 2021/915), with the blanks filled in.
+**High-value "describe-and-evidence, official EU template" example:** OpenProject's DPA is not custom-drafted prose but the literal EU Commission-mandated Controller-to-Processor Standard Contractual Clauses (per Art. 28(7) GDPR, EU Decision 2021/915), with the blanks filled in.
 
 Source: [openproject.org/legal/data-processing-agreement](https://www.openproject.org/legal/data-processing-agreement/) — "Last updated: 2024-03-28"
 
@@ -500,7 +502,7 @@ This is the thinnest area of the entire corpus. Findings:
 
 > "We may revise these Terms of Use at any time by amending this page. You should check this page from time to time to take notice of any changes that we make; as such changes will be binding upon you. No notice of any changes shall be given. We may update the Site from time to time, and may change the content at any time. **We do not guarantee that our Site or any content on it will be free from errors or omissions.** We make no promise that the Site will always be maintained with the same DNS names, IP addresses, authentication methods or URLs, or that it will always be available and uninterrupted."
 
-This is boilerplate general-website language, not a subprocessor-specific accuracy clause — but it is exactly the kind of blanket disclaimer that, read literally, would cover errors in the sub-processor table itself. Worth flagging to the founder as the *type* of clause that exists, while noting it wasn't purpose-drafted for this content.
+This is boilerplate general-website language, not a subprocessor-specific accuracy clause — but it is the type of blanket disclaimer that, read literally, covers errors in the sub-processor table itself, even though it was not purpose-drafted for this content.
 
 **2. "DPA controls over Agreement" precedence clauses are everywhere — but these are almost always about DPA-vs-main-contract conflicts, NOT about DPA-text-vs-published-list conflicts.** Examples of the (different, more common) pattern found via search:
 > x.ai: "If and to the extent that more specific terms of this DPA conflict with the terms of the Agreement, the more specific terms of this DPA shall control."

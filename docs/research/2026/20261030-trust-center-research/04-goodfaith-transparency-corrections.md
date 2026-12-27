@@ -1,6 +1,10 @@
 # Good-Faith Clauses, Transparency Commitments, and Mistake-Correction Processes With Time Windows
 
-Access date: 2026-07-20
+**Navigation:** [Index](./00-INDEX.md) · [01 Tooling](./01-tooling-landscape.md) · [02 Trust Center Terms](./02-trust-center-terms.md) · [03 Subprocessor Practices](./03-subprocessor-practices.md) · [05 Synthesis](./05-clause-patterns.md)
+
+**Sections:** [Good faith](#good-faith) · [Transparency practice](#transparency-practice) · [Corrections and time windows](#corrections-and-time-windows) · [Freshness mechanisms](#freshness-mechanisms)
+
+Access date: `2026-07-20`. Survey of ~40 sources covering Vulnerability Disclosure Policy (VDP) safe harbors, public transparency practices, warrant canaries, breach-notice and correction SLAs, and freshness mechanisms (`security.txt` and public policy pull requests).
 
 ## Pattern summary
 
@@ -146,7 +150,7 @@ Related: HackerOne, "Safe Harbor Overview & FAQ" — URL: https://docs.hackerone
 >
 > Hiring: https://www.dropbox.com/jobs/search?q=security
 
-Source: Dropbox live security.txt file. — URL: https://www.dropbox.com/.well-known/security.txt — fetched 2026-07-20; no `Expires:` field present (see Freshness mechanisms / Gaps — this is a real-world RFC 9116 non-compliance example).
+Source: Dropbox live security.txt file. — URL: https://www.dropbox.com/.well-known/security.txt — fetched 2026-07-20; no `Expires:` field present (see [Freshness mechanisms](#freshness-mechanisms) — this is a real-world RFC 9116 non-compliance example).
 
 ### A&O Shearman — Vulnerability Disclosure Policy (full, non-tech-company example)
 
@@ -332,7 +336,7 @@ Source: TechCrunch (2013-11-05), "Apple Employs 'Warrant Canary' To Warn Users O
 
 ---
 
-## Corrections & time windows
+## Corrections and time windows
 
 ### GDPR Article 33 — full text (breach notification to the supervisory authority)
 
