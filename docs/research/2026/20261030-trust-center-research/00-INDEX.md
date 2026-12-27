@@ -10,7 +10,7 @@ Point-in-time background research compiled on `2026-07-20` (committed to this re
 
 | File | Contents | Coverage |
 |---|---|---|
-| [00-INDEX.md](./00-INDEX.md) | Scope, file map, quick answers, decision hooks, and gaps | Index |
+| [00-INDEX.md](./00-INDEX.md) | Scope, file map, quick answers, decision hooks, verification log, and gap reports | Index |
 | [01-tooling-landscape.md](./01-tooling-landscape.md) | Commercial trust-center platforms (SafeBase/Drata, Conveyor, Vanta, Secureframe, Whistic, OneTrust, TrustCloud, Sprinto, Scytale, Anecdotes, HyperComply, Oneleet, Thoropass, Delve), open-source options (Probo, Comp AI, Kodus, sbomify, opentrust, verity, bounded-systems), and the March 2026 Delve scandal | 15 commercial, 7 OSS/DIY |
 | [02-trust-center-terms.md](./02-trust-center-terms.md) | Verbatim terms, disclaimers, and precedence language from live trust centers and platform Terms of Use (OpenAI, Salesforce, Atlassian, GitLab, Datadog, Zoom, Slack, Stripe, Cloudflare, Twilio, HashiCorp, Notion, PagerDuty, Vercel, PostHog, Palo Alto Networks, Drata, Vanta, Secureframe, ZenGRC, Lev, 37signals, Fathom Analytics, Plausible, Buttondown, Bear Blog) | ~30 organizations |
 | [03-subprocessor-practices.md](./03-subprocessor-practices.md) | Data Processing Agreement (DPA) subprocessor clauses and list pages: notice windows, objection rights, deemed consent, emergency carve-outs, GDPR Art. 28(2) text, and errors/omissions findings | ~27 organizations |
@@ -39,9 +39,29 @@ This corpus maps to open items tracked in [REMAINING_DECISIONS.md](../../../../R
 - **Terms and DPA canonical-source clause:** Informed by the three precedence patterns in Section 4 of [05-clause-patterns.md](./05-clause-patterns.md) and the `github/site-policy` public pull-request model in [04-goodfaith-transparency-corrections.md](./04-goodfaith-transparency-corrections.md#freshness-mechanisms).
 - **Describe-and-evidence framing:** Matches Lev's accuracy/precedence note and CTO intro (in [02-trust-center-terms.md](./02-trust-center-terms.md)) and the separation of self-attested vs. independently audited controls highlighted by the Delve fallout (in [01-tooling-landscape.md](./01-tooling-landscape.md)).
 
-## Confidence and gaps
+## Verification, confidence, and gaps
 
-- **Spot-verified (`2026-07-20`, 4 of 4 passed):** Secureframe Website Terms, Lev "A note on this documentation", Stripe service-providers page, and AFFiNE Editorial Policy — see [05-clause-patterns.md](./05-clause-patterns.md#verification-status).
-- **Client-rendered JavaScript shells:** Vanta-hosted and some Conveyor/Wolfia portals (Anthropic, Snowflake, Notion's hosted portal, Deltek, Scytale, Oneleet) returned empty bodies to plain HTTP fetch; body text could not be captured without a headless browser.
-- **Secondary or dated sources:** Anthropic's subprocessor terms rest on a September 2023 DPA PDF; Microsoft's 6-month/30-day split is quoted via PPC Land reporting rather than Microsoft's primary DPA page; Treviya and fremforge post-mortem windows and comparison-page correction clauses come from smaller sites and should be treated as pattern evidence rather than authority; no public Tuta subprocessor notice text was found.
-- **Per-file gap logs:** Each source file (`01`–`04`) ends with a `Not found / gaps` section listing every unverified snippet and failed fetch.
+Append new verification passes and gap/confidence reports chronologically below rather than overwriting prior entries. Standalone follow-up reports belong in new dated files under `docs/research/YYYY/` or `docs/reviews/` (see [docs/research/README.md](../../README.md)) and should be linked in these tables.
+
+### Verification log
+
+| ID | Date | Scope and method | Result | Record |
+|---|---|---|---|---|
+| `V1` | `2026-07-20` | Independent direct HTTP re-fetch of 4 cited sources: Secureframe Website Terms, Lev "A note on this documentation", Stripe `service-providers` page, and AFFiNE Editorial Policy | 4/4 confirmed verbatim | [05-clause-patterns.md](./05-clause-patterns.md#verification-status) |
+
+### Confidence and gap reports
+
+| ID | Date | Scope | Summary | Location |
+|---|---|---|---|---|
+| `G1` | `2026-07-20` | Initial compilation baseline across files `01`–`05` | Flags snippet-only citations, JS-shell fetch failures, dated/secondary legal sources, and unlocated targets | Per-file `Not found / gaps` sections in [01](./01-tooling-landscape.md), [02](./02-trust-center-terms.md), [03](./03-subprocessor-practices.md), [04](./04-goodfaith-transparency-corrections.md); synthesis in [05](./05-clause-patterns.md#verification-status) |
+
+### Tracked gaps
+
+Update `Status` to reference the resolving pass or report ID (for example, `Resolved (V2)` or `Superseded (G2)`) as follow-up work lands.
+
+| Gap ID | Report | Category | Affected items | Constraint / handling | Status |
+|---|---|---|---|---|---|
+| `G1.1` | `G1` | Client-rendered JavaScript shells | Vanta-hosted and select Conveyor/Wolfia portals (Anthropic, Snowflake, Notion's hosted portal, Deltek, Scytale, Oneleet) | Plain HTTP fetch returned empty bodies; requires headless-browser rendering to capture body text | Open |
+| `G1.2` | `G1` | Secondary or dated legal texts | Anthropic subprocessor terms (Sept 2023 DPA PDF); Microsoft 6-month/30-day split (quoted via PPC Land); Fathom Analytics vs. `trust.fathom.video` domain attribution | Re-fetch primary contract/domain before citing in policy or legal text | Open |
+| `G1.3` | `G1` | Search-snippet-only quotes | Harness, L2L, Lilt, Deltek NDA, AWS GDPR DPA objection detail, OneTrust visitor terms | Captured from search snippets without full-page fetch; verify verbatim text before relying on wording | Open |
+| `G1.4` | `G1` | Niche or unlocated sources | Treviya and fremforge post-mortem windows; comparison-page correction clauses; Tuta subprocessor notice text (not found) | Treat smaller sites as pattern evidence rather than authority; check Tuta enterprise pages directly | Open |
