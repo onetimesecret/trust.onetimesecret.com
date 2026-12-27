@@ -1,0 +1,24 @@
+docs/research/2026/20261030-trust-center-research/00-INDEX.md
+  h_c08d886a405493 3-7,11,13-18,22-33,35,37-40,44-47
+docs/research/2026/20261030-trust-center-research/01-tooling-landscape.md
+  h_c08d886a405493 3-5,9,334,366,406,414,420,430
+docs/research/2026/20261030-trust-center-research/02-trust-center-terms.md
+  h_c08d886a405493 3-5,193,219,382,414,418
+docs/research/2026/20261030-trust-center-research/03-subprocessor-practices.md
+  h_c08d886a405493 3-5,48,334,339,347,379,415,428,440,505
+docs/research/2026/20261030-trust-center-research/04-goodfaith-transparency-corrections.md
+  h_c08d886a405493 3-7,153,339
+docs/research/2026/20261030-trust-center-research/05-clause-patterns.md
+  h_c08d886a405493 3-5,22,30,49,57,70,95,99,102,105-109,111,117,127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cecd44980b28240eb3ef0457f9a903668fe8a21a",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
